@@ -1,0 +1,5 @@
+print("welcome to python programming")
+print("Glory")
+print(100)
+print(20 + 30)
+print(2 * 3)
